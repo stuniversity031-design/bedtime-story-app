@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { Sparkles, Book, ArrowRight, ArrowLeft, Loader2, Heart, Star, Moon, Sun, Cloud, Crown, Zap, Check, BookOpen, Volume2, VolumeX, Music } from 'lucide-react';
+import { Sparkles, Loader2, Heart, Check, BookOpen } from 'lucide-react';
 
 export default function BedtimeStory() {
   const [currentStep, setCurrentStep] = useState(-2);
   const [email, setEmail] = useState('');
-  const [selectedPlan, setSelectedPlan] = useState(null);
+  const [, setSelectedPlan] = useState(null);
   const [formData, setFormData] = useState({
     age: '',
     gender: '',
@@ -13,7 +13,7 @@ export default function BedtimeStory() {
     lesson: ''
   });
   const [storyText, setStoryText] = useState('');
-  const [isGenerating, setIsGenerating] = useState(false);
+  const [, setIsGenerating] = useState(false);
 
   const interests = [
     'Animals', 'Space & Stars', 'Ocean & Sea Life', 'Dinosaurs', 'Magic & Fantasy',
